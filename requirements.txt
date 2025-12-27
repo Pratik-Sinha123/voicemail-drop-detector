@@ -1,0 +1,8 @@
+deepgram-sdk
+librosa
+soundfile
+numpy
+scipy
+pydub
+requests
+websockets
