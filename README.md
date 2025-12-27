@@ -19,7 +19,7 @@ VOICEMAIL-DROP-DETECTOR/
 │   ├── __init__.py
 │   ├── detector.py       # Core voicemail detection logic
 │   └── processor.py      # (Optional) audio helpers
-├── demo_audio.py         # Demo runner (optional)
+
 ├── demo_results.md       # Output observations
 ├── main.py               # Main execution file
 ├── requirements.txt
